@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#ccff00">
+  <title>Тренировка</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-top">
+        <button class="back-btn" id="back-btn">✕</button>
+        <h1 class="app-title">workout-today</h1>
+        <button class="menu-btn">⋯</button>
+      </div>
+    </header>
+
+    <!-- Date Info -->
+    <section class="workout-date-section">
+      <h2 class="workout-main-title" id="workout-main-title">ГРЕБЛЯ + КОР</h2>
+      <p class="workout-date" id="workout-date">20 МАРТА 2026</p>
+      <p class="workout-duration" id="workout-duration">ПТ · 40–50 МИН</p>
+      <p class="program-label">// ПРОГРАММА ТРЕНИРОВКИ</p>
+    </section>
+
+    <!-- Progress Mini -->
+    <section class="mini-progress">
+      <p>Тренировка <span id="mini-current">8</span> из <span id="mini-total">12</span></p>
+      <div class="mini-progress-bar">
+        <div class="mini-progress-fill" id="mini-progress-fill"></div>
+      </div>
+    </section>
+
+    <!-- Warmup -->
+    <section class="warmup-section">
+      <div class="warmup-card">
+        <span class="warmup-icon">🔥</span>
+        <div class="warmup-content">
+          <h3 class="warmup-title">Разминка — <span id="warmup-time">5 мин</span></h3>
+          <p class="warmup-desc" id="warmup-desc">Лёгкая гребля + суставная гимнастика</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exercises -->
+    <section class="exercises-section">
+      <p class="section-label" id="section-label">// ГРЕБЛЯ + КОР</p>
+      <div class="exercises-list" id="exercises-list">
+        <!-- Заполняется JS -->
+      </div>
+    </section>
+
+    <!-- Complete Button -->
+    <section class="complete-section">
+      <div class="complete-info">
+        <p>Выполнено: <span id="completed-count">0</span>/<span id="total-count">0</span></p>
+        <p class="today-date">Сегодня: <span id="today-date"></span></p>
+      </div>
+      <button class="complete-btn" id="complete-btn">
+        ✓ Завершить тренировку
+      </button>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

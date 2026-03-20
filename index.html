@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="theme-color" content="#ccff00">
+  <title>Workout Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-top">
+        <h1 class="app-title">workout-today</h1>
+        <button class="menu-btn">⋯</button>
+      </div>
+    </header>
+
+    <!-- Progress Section -->
+    <section class="progress-section">
+      <div class="progress-header">
+        <h2 class="progress-title">ТРЕНИРОВКА <span id="current-workout">8</span> ИЗ <span id="total-workouts">12</span></h2>
+        <span class="progress-percent" id="progress-percent">67%</span>
+      </div>
+      <div class="progress-bar-container">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+      <p class="phase-info">Фаза 1 · Неделя <span id="current-week">3</span></p>
+    </section>
+
+    <!-- Current Date -->
+    <section class="date-section">
+      <p class="date-text" id="current-date">20 МАРТА 2026</p>
+      <p class="day-text" id="current-day">ПТ · 40–50 МИН</p>
+    </section>
+
+    <!-- Workout Info -->
+    <section class="workout-info">
+      <h2 class="workout-day" id="workout-day">ДЕНЬ 3</h2>
+      <p class="workout-type" id="workout-type">ГРЕБЛЯ + КОР</p>
+    </section>
+
+    <!-- Action Button -->
+    <section class="action-section">
+      <button class="start-btn" id="start-workout-btn">
+        <span class="btn-icon">⚡</span>
+        Начать тренировку
+      </button>
+    </section>
+
+    <!-- History Section -->
+    <section class="history-section">
+      <h3 class="history-title">История тренировок</h3>
+      <div class="history-list" id="history-list">
+        <!-- Заполняется JS -->
+      </div>
+    </section>
+
+    <!-- Settings -->
+    <section class="settings-section">
+      <button class="settings-btn" id="reset-btn">🔄 Сбросить прогресс</button>
+      <button class="settings-btn" id="edit-btn">✏️ Изменить номер тренировки</button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Workout Tracker v2.0</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

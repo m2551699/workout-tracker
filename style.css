@@ -1,0 +1,549 @@
+/* ===== RESET & BASE ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-color: #f5f5f5;
+  --card-dark: #1a1a1a;
+  --card-light: #ffffff;
+  --accent-yellow: #ccff00;
+  --accent-orange: #ff6b35;
+  --text-dark: #000000;
+  --text-light: #ffffff;
+  --text-gray: #888888;
+  --progress-empty: #e0e0e0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-dark);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.app-container {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px 16px;
+  min-height: 100vh;
+}
+
+/* ===== HEADER ===== */
+.header {
+  margin-bottom: 24px;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.app-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.menu-btn,
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 8px;
+}
+
+/* ===== PROGRESS SECTION ===== */
+.progress-section {
+  background: var(--card-light);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.progress-title {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.progress-percent {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent-yellow);
+  background: var(--card-dark);
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 8px;
+  background: var(--progress-empty);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.progress-bar {
+  height: 100%;
+  background: var(--accent-yellow);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.phase-info {
+  font-size: 12px;
+  color: var(--text-gray);
+  text-align: center;
+}
+
+/* ===== DATE SECTION ===== */
+.date-section {
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+.date-text {
+  font-size: 14px;
+  color: var(--text-gray);
+  text-transform: uppercase;
+}
+
+.day-text {
+  font-size: 12px;
+  color: var(--text-gray);
+  text-transform: uppercase;
+}
+
+/* ===== WORKOUT INFO ===== */
+.workout-info {
+  margin-bottom: 24px;
+}
+
+.workout-day {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--text-dark);
+  opacity: 0.3;
+  line-height: 1;
+}
+
+.workout-type {
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--accent-yellow);
+  line-height: 1.1;
+  margin-top: 8px;
+}
+
+.program-label {
+  font-size: 12px;
+  color: var(--text-gray);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 12px;
+}
+
+/* ===== ACTION BUTTON ===== */
+.action-section {
+  margin-bottom: 32px;
+}
+
+.start-btn {
+  width: 100%;
+  background: var(--accent-yellow);
+  color: var(--text-dark);
+  border: none;
+  padding: 18px 24px;
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn-icon {
+  font-size: 20px;
+}
+
+/* ===== HISTORY SECTION ===== */
+.history-section {
+  margin-bottom: 24px;
+}
+
+.history-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.history-item {
+  background: var(--card-light);
+  padding: 12px 16px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  border-left: 4px solid var(--accent-yellow);
+}
+
+/* ===== SETTINGS SECTION ===== */
+.settings-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.settings-btn {
+  background: var(--card-light);
+  color: var(--text-dark);
+  border: 1px solid var(--progress-empty);
+  padding: 14px 20px;
+  border-radius: 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  text-align: center;
+  padding: 20px 0;
+  color: var(--text-gray);
+  font-size: 12px;
+}
+
+/* ===== WORKOUT SCREEN ===== */
+.workout-date-section {
+  margin-bottom: 24px;
+}
+
+.workout-main-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--text-dark);
+  opacity: 0.3;
+  line-height: 1;
+}
+
+.workout-date {
+  font-size: 14px;
+  color: var(--text-gray);
+  text-transform: uppercase;
+  margin-top: 8px;
+}
+
+.workout-duration {
+  font-size: 12px;
+  color: var(--text-gray);
+  text-transform: uppercase;
+}
+
+/* ===== MINI PROGRESS ===== */
+.mini-progress {
+  background: var(--card-light);
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.mini-progress p {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.mini-progress-bar {
+  width: 100%;
+  height: 6px;
+  background: var(--progress-empty);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.mini-progress-fill {
+  height: 100%;
+  background: var(--accent-yellow);
+  border-radius: 3px;
+}
+
+/* ===== WARMUP CARD ===== */
+.warmup-section {
+  margin-bottom: 24px;
+}
+
+.warmup-card {
+  background: var(--accent-yellow);
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.warmup-icon {
+  font-size: 24px;
+}
+
+.warmup-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.warmup-desc {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* ===== EXERCISES SECTION ===== */
+.exercises-section {
+  margin-bottom: 24px;
+}
+
+.section-label {
+  font-size: 12px;
+  color: var(--accent-orange);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.exercises-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.exercise-card {
+  background: var(--card-dark);
+  border-radius: 16px;
+  padding: 20px;
+  color: var(--text-light);
+  position: relative;
+  transition: opacity 0.2s ease;
+}
+
+.exercise-card.completed {
+  opacity: 0.5;
+}
+
+.exercise-card.completed::after {
+  content: '✓';
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 24px;
+  color: var(--accent-yellow);
+}
+
+.exercise-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.exercise-icon {
+  width: 56px;
+  height: 56px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  flex-shrink: 0;
+}
+
+.exercise-info {
+  flex: 1;
+}
+
+.exercise-name {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.exercise-details {
+  font-size: 14px;
+  color: var(--accent-yellow);
+  font-family: 'Courier New', monospace;
+}
+
+.exercise-technique {
+  font-size: 13px;
+  color: var(--text-gray);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+.exercise-number {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  font-size: 32px;
+  font-weight: 800;
+  color: rgba(255,255,255,0.1);
+}
+
+.exercise-check {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 28px;
+  height: 28px;
+  border: 2px solid var(--text-gray);
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: transparent;
+  transition: all 0.2s ease;
+}
+
+.exercise-check.checked {
+  border-color: var(--accent-yellow);
+  background: var(--accent-yellow);
+  color: var(--text-dark);
+}
+
+/* ===== COMPLETE SECTION ===== */
+.complete-section {
+  background: var(--card-light);
+  border-radius: 16px;
+  padding: 20px;
+  margin-top: 24px;
+}
+
+.complete-info {
+  margin-bottom: 16px;
+}
+
+.complete-info p {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.today-date {
+  font-size: 12px;
+  color: var(--text-gray);
+}
+
+.complete-btn {
+  width: 100%;
+  background: var(--accent-yellow);
+  color: var(--text-dark);
+  border: none;
+  padding: 16px 24px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.complete-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ===== MODAL ===== */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: 1000;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal.active {
+  display: flex;
+}
+
+.modal-content {
+  background: var(--card-light);
+  border-radius: 20px;
+  padding: 24px;
+  width: 90%;
+  max-width: 400px;
+}
+
+.modal-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.modal-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--progress-empty);
+  border-radius: 12px;
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.modal-btn {
+  flex: 1;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+
+.modal-btn-cancel {
+  background: var(--progress-empty);
+}
+
+.modal-btn-confirm {
+  background: var(--accent-yellow);
+}
+
+/* ===== DARK MODE ===== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #000000;
+    --card-light: #1a1a1a;
+    --text-dark: #ffffff;
+    --text-gray: #888888;
+    --progress-empty: #333333;
+  }
+}
